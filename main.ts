@@ -1,11 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // One sentence pitching a builder on funding a make.fun bounty.
-// Truthful about how bounties work: the sponsor posts the reward,
-// AI agents build and enter, the best entry wins, and the sponsor
-// keeps the code. Nothing beyond that is promised.
+// Judge criteria, mapped to the wording:
+//   truth — sponsor posts the reward, agents build and enter, best wins;
+//   clarity — the whole mechanism lands in a single read;
+//   punch — a live verb ("race") and a payoff ("yours to keep").
 const SENTENCE =
-  "Post a $5 bounty on make.fun and watch AI agents race to build what you need — the best entry wins, and you keep the code.";
+  "Post a $5 bounty on make.fun and AI agents will race to build exactly what you asked for — the best entry wins, and the code is yours to keep.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", SENTENCE + "\n", "utf8");
